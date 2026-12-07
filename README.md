@@ -1,16 +1,46 @@
-# React + Vite
+# 📝 React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo List Application** built with React and Vite.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit Todo App](https://ngadi-mohamed.github.io/React-ToDo-App/)
 
-## React Compiler
+## 📸 Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Todo List page
 
-## Expanding the ESLint configuration
+![Todo](./public/screenshots/todo.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Todo dark](./public/screenshots/todo_dark.png)
+
+### Todo List Mobile
+
+![Todo mobile](./public/screenshots/todo_mobile.png)
+
+![Todo mobile dark](./public/screenshots/todo_mobile_dark.png)
+
+## ✨ Features
+
+* ➕ Add new tasks
+* ✏️ Edit existing tasks using a modal
+* 🗑️ Delete tasks
+* ✅ Mark tasks as completed
+* 🔍 Filter tasks (All, Active, Completed)
+* 💾 Save tasks in Local Storage
+* 🌙 Dark / Light mode with theme persistence
+* 📱 Responsive design
+
+## 🛠️ Technologies Used
+
+* React
+* JavaScript
+* HTML5
+* Tailwind CSS
+* DaisyUI
+* Vite
+* Local Storage
+
+## 👨‍💻 Author
+
+**Mohamed NGADI**
